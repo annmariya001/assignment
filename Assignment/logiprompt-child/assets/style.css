@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;margin:0;padding:0}
+.container{max-width:1100px;margin:auto;padding:20px}
+.hero h1{font-size:50px;margin-bottom:20px}
+.hero p{font-size:20px;margin-bottom:30px}
+.services-grid h3{margin-top:15px}
